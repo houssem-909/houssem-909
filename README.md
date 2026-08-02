@@ -1,116 +1,125 @@
 # 👋 Hi, I'm Houssem Jouini
 
-💻 **Full-Stack Developer & designer**  
-🚀 Passionate about building modern web applications, integrating AI tools, and creating impactful digital solutions.
+💻 **Full-Stack Developer & Intelligent Systems Integrator**
+🚀 Building modern web & mobile applications, integrating AI into real products, and creating impactful digital solutions.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Information Technology student at **ISET Bizerte** (Bachelor’s degree in progress)  
-- 💻 Focused on **Full-Stack Web Development** and modern software architecture  
-- ⚡ Experienced in building **web applications, APIs, and scalable backend systems**  
-- 🧠 Interested in **AI integration within digital products and web platforms**  
-- 🖥 Background in **IT infrastructure, system setup, and technical support**  
-- 🤝 Enjoy working in **collaborative environments and solving real-world problems**
+- 🎓 Computer Science graduate from **ISET Bizerte** — Licence Appliquée en Technologies de l'Informatique, Développement des Systèmes d'Information (Graduated with distinction, 16.09/20)
+- 🎒 Admitted to **ESPRIT's alternance engineering cycle**, starting 2026/2027
+- 💻 Focused on **full-stack web architecture**, scalable REST APIs, and cross-platform mobile development
+- 🧠 Strong focus on **exploiting AI tools** (OpenAI, Gemini, Claude, Cloudflare AI) to accelerate development and build intelligent features
+- 📞 Also building **conversational/voice AI systems** (Twilio, Deepgram, ElevenLabs)
+- 🖥 Background in **IT infrastructure, system setup, and technical support**
+- 🎨 Multi-disciplinary: software engineering + **graphic design** + entrepreneurial thinking
 
 ### 🎨 Additional Expertise
-
-- 🤖 **AI-assisted content creation and workflow automation**  
-- 🎨 **Graphic design** (logos, posters, branding visuals)  
-- 🎬 **Video editing and digital content production**  
-- 📱 Visual design for **social media and digital platforms**
+- 🤖 AI-assisted content creation and workflow automation
+- 🎨 Graphic design (logos, posters, branding visuals)
+- 🎬 Video editing and digital content production
+- 📱 Visual design for social media and digital platforms
 
 ---
 
 ## ⚙️ Tech Stack
 
-### 💻 Languages
-JavaScript • TypeScript • Python • Java • PHP • C • HTML • CSS • Dart
+**Languages:** Java • Python • JavaScript • TypeScript • Dart • PHP • SQL
 
-### 🎨 Frontend
-React.js • Next.js • Vue.js
+**Frontend:** React.js • Next.js • Vue.js • HTML5 • CSS3 • Tailwind CSS
 
-### ⚙️ Backend
-Node.js • Nest.js • Laravel • Spring Boot
+**Backend:** NestJS • Spring Boot • Node.js • Laravel
 
-### 🗄 Databases
-MySQL • Oracle
+**Mobile:** Flutter • Firebase • Android Studio • Kotlin
 
-### 🛠 Tools & Environment
-Git • Docker • VS Code • JetBrains IDEs
+**Databases:** MySQL • PostgreSQL • Oracle
 
-### 📊 Python Libraries
-Pandas • NumPy • Matplotlib
+**AI & Automation:** OpenAI / Gemini API • Claude API • AI Agents Integration • Prompt Engineering • n8n Workflows • Cloudflare AI • Twilio • Deepgram • ElevenLabs
+
+**DevOps & Tools:** Docker • Git • GitHub • Postman • Linux
 
 ---
 
 ## 💼 Professional Experience
 
-### 💻 Full-Stack Developer Intern  
-**Zedney Creative**  
-📅 Jan 2025 – Mar 2025
+### 💻 Full-Stack Developer Intern — Final Year Project
+**INES Startup** · Feb 2026 – Jun 2026
+- Designed and developed an adaptive learning platform (KidAI) built on intelligent systems
+- Built features for automated data analysis, content drafting, and asset handling
+- Developed scalable REST APIs with NestJS & TypeScript, and a responsive React frontend with real-time rendering
+- Leveraged Cloudflare AI and public LLM APIs for core features
+- Designed UML diagrams and software architecture following Agile Scrum
 
-- Developed modern web applications using **React.js, Next.js, and TypeScript**
-- Built backend APIs with **Nest.js**
-- Integrated **MySQL databases**
-- Used **Docker** for containerized environments and deployment
-- Participated in **testing, validation, and technical documentation**
+### 💻 Full-Stack Developer Intern
+**Zedney Creative** · Jan 2025 – Feb 2025
+- Developed responsive web applications with React.js and Next.js
+- Implemented backend services with NestJS and MySQL
+- Containerized applications with Docker
+- Collaborated on API integration, testing, and deployment
+
+### 🖥 IT Support Intern
+**SACEM Industrie** · Jan 2024 – Feb 2024
+- Installed and configured workstations, performed hardware diagnostics and preventive maintenance
+- Assisted users with technical issues and network troubleshooting
 
 ---
 
-### 🖥 IT Support Intern  
-**SACEM Industrie**  
-📅 Jan 2024 – Mar 2024
+## 🚀 Featured Projects
 
-- Installed and configured operating systems
-- Assisted with **network configuration and troubleshooting**
-- Supported company IT infrastructure and employee workstations
-- Worked with **Active Directory and hardware maintenance**
+### 🌱 EcoSync — Smart Urban Carbon Tracker
+`React` `TypeScript` `Tailwind` `MySQL` `Gemini API`
+Carbon intelligence app with interactive data maps for individuals, enterprises, and smart cities — AI sustainability assistant, 90-day predictive analytics, carbon budget wallet, live AQI dashboards, and multi-scope ESG reporting.
 
----
+### 🧠 KidAI — AI-Powered Adaptive Learning Platform
+`NestJS` `React` `TypeScript` `Flutter` `MySQL` `Cloudflare AI`
+Final Year Project — an intelligent educational platform personalizing learning based on academic performance and behavioral KPIs, with backend micro-utilities generating dynamic practice items, stories, and visual modules. Built over 8 Agile Scrum sprints with full UML documentation.
 
-## 🚀 Projects
+### 🦷 AI Dentist Receptionist (DentAI)
+`Node.js` `Twilio` `Deepgram` `Claude API` `ElevenLabs` `NestJS` `MySQL`
+Multi-tenant SaaS AI voice receptionist for dental clinics — handles real-time appointment booking, rescheduling, and FAQ inquiries through conversational LLM logic.
 
-### 🌐 Full-Stack Web Application
-**Stack:** React.js • Node.js • MySQL • Docker  
-A scalable web platform demonstrating full-stack architecture, API integration, and containerized deployment.
+### 🔥 Hire Fire
+`Angular` `NestJS` `MySQL` `MongoDB`
+AI-assisted networking platform connecting junior and senior entrepreneurs, with secure job-post configuration and intelligent capability filtering.
 
-### 📱 Interactive Web Platform
-**Stack:** Next.js • TypeScript • MySQL  
-A responsive web application focused on performance, modern UI, and usability.
+### 💰 My Money Manager
+`Java` `Spring Boot` `SQL`
+Financial optimization app governing deposits, withdrawals, and cash flows, backed by an optimized database schema and detailed UML design.
 
-*(More projects will be added soon.)*
+### 🛍 EL-MALL.TN
+`NestJS` `React` `MySQL`
+E-commerce aggregation platform centralizing Tunisian men's clothing brands into a single catalog hub, with custom data extraction and catalog sync utilities.
 
 ---
 
 ## 🎓 Education
 
-🎓 **Bachelor’s Degree in Information Technology (In Progress)**  
-ISET Bizerte – Tunisia  
-Partnership with **INSA Toulouse** & **Université de Lorraine**
+**Licence Appliquée en Technologies de l'Informatique — DSI**
+ISET Bizerte, Tunisia (2023 – 2026) · Grade: 16.09/20 · Final Year Project: Excellent
+*In partnership with INSA Toulouse & Université de Lorraine*
 
-🎓 **Technical Baccalaureate**  
-Lycée Ibn Sina – Bizerte
+**Admitted:** ESPRIT alternance engineering cycle, 2026/2027
+
+**Technical Baccalaureate** — Lycée Ibn Sina, Bizerte
+
+---
+
+## 📜 Certifications
+- Claude Code in Action — Anthropic
 
 ---
 
 ## 🌍 Languages
-
-🇸🇦 Arabic  
-🇫🇷 French  
-🇬🇧 English
+🇹🇳 Arabic (Native) • 🇫🇷 French (Professional) • 🇬🇧 English (Professional)
 
 ---
 
 ## 🤝 Connect With Me
+🔗 **https://linktr.ee/houssem_909** — GitHub, LinkedIn, social platforms, and more
 
-All my professional platforms and social profiles are available here:
-
-🔗 **https://linktr.ee/houssem_909**
-
-This hub contains my **GitHub, LinkedIn, social platforms, and other ways to connect.**
+📧 jouinihoussem200@gmail.com
+📍 Bizerte, Tunisia
 
 ---
-
-⭐ **Thanks for visiting my GitHub profile!**
+⭐ Thanks for visiting my GitHub profile!
