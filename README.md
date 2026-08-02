@@ -99,8 +99,6 @@ E-commerce aggregation platform centralizing Tunisian men's clothing brands into
 ISET Bizerte, Tunisia (2023 – 2026) · Grade: 16.09/20 · Final Year Project: Excellent
 *In partnership with INSA Toulouse & Université de Lorraine*
 
-**Admitted:** ESPRIT alternance engineering cycle, 2026/2027
-
 **Technical Baccalaureate** — Lycée Ibn Sina, Bizerte
 
 ---
